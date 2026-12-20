@@ -1,4 +1,4 @@
-# 🤖 Smart AutoML
+# Smart AutoML
 
 ### Automated Machine Learning Platform
 
@@ -10,7 +10,7 @@ Smart AutoML simplifies the machine learning workflow by allowing users to uploa
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---|---|
