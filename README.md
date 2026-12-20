@@ -265,16 +265,16 @@ smart-automl
 
 ## 🔮 Future Enhancements
 
-- [ ] Support for additional machine learning algorithms.
-- [ ] Automated feature engineering.
-- [ ] Advanced hyperparameter optimization using Optuna.
-- [ ] Support for unsupervised learning and clustering.
-- [ ] Automated outlier detection.
-- [ ] Interactive model comparison dashboard.
-- [ ] Model performance monitoring.
-- [ ] Experiment tracking and prediction history.
-- [ ] Cloud-based model deployment.
-- [ ] User authentication and dataset management.
+-  Support for additional machine learning algorithms.
+-  Automated feature engineering.
+-  Advanced hyperparameter optimization using Optuna.
+-  Support for unsupervised learning and clustering.
+-  Automated outlier detection.
+-  Interactive model comparison dashboard.
+-  Model performance monitoring.
+-  Experiment tracking and prediction history.
+-  Cloud-based model deployment.
+-  User authentication and dataset management.
 
 ---
 
